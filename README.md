@@ -3,7 +3,7 @@
 **Web de lujo construida sobre un sistema de secciones reutilizables con editor visual en tiempo real.**
 *A luxury website built on a reusable, block-based content system with a live visual editor.*
 
-🔗 **Demo:** `https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/` · **Editor:** `…/admin.html`
+🔗 **Demo:** `https://github.com/robertomilla591-netizen/Maison-V-relle.git` · **Editor:** `…/admin.html`
 
 ![Página principal](docs/hero.png)
 
@@ -108,7 +108,7 @@ python -m http.server 8000
 
 1. Sube el repositorio a GitHub.
 2. Ve a **Settings → Pages**, elige **Deploy from a branch**, rama `main` y carpeta `/ (root)`.
-3. En un minuto estará en `https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/`.
+3. En un minuto estará en `https://github.com/robertomilla591-netizen/Maison-V-relle.git`.
 
 ---
 
